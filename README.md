@@ -17,6 +17,11 @@ next to the list, named with its hash (`icon` and `icon_digest` in
 [front page](https://apps2samsung.github.io/repository-example/) has the address, the key fingerprint
 and the apps.
 
+Beta versions come along by themselves: when one of the apps has a newer release marked as a
+pre-release on GitHub, with a higher version in the package, the publish workflow lists it as that
+app's `beta`, for users who turn on beta versions
+([how it works](https://github.com/Apps2Samsung/tizen-community-packages/blob/main/docs/repositories.md#beta-versions)).
+
 It lists two Apps2Samsung apps, Reolink Viewer and Overscan, which are also in the official catalog.
 There's no need to add it for everyday use; you can, to try how a repository looks in Apps2Samsung
 ("Also offered by", the key check, Send sources to TV).
